@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K&S Gourmet – Artisan Boards for Special Moments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+ 
+<!-- ══════════ NAVBAR ══════════ -->
+<nav id="nav">
+  <a href="#home" class="logo">
+     <img src="imagenes/logo.PNG" alt="Logotipo de la empresa" width="50">
+    <div>
+      <div class="logo-text">K&amp;<span>S</span> Gourmet</div>
+      <span class="logo-sub">Charcuterie ·Utah</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+      <a href="https://wa.me/18014717367?text=Hello!%20I%20would%20like%20to%20place%20an%20order%20at%20K%26S%20Gourmet" target="_blank" class="btn-nav-wa">
+        <i class="fab fa-whatsapp"></i> Order Now
+      </a>
+    </li>
+  </ul>
+  <div class="ham" id="ham" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+ 
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#home"     onclick="closeMenu()">Home</a>
+  <a href="#products" onclick="closeMenu()">Products</a>
+  <a href="#about"    onclick="closeMenu()">About Us</a>
+  <a href="#location" onclick="closeMenu()">Location</a>
+  <a href="#contact"  onclick="closeMenu()">Contact</a>
+  <a href="https://wa.me/18014717367" target="_blank" class="mob-wa">
+    <i class="fab fa-whatsapp"></i> Order on WhatsApp
+  </a>
+</div>
+ 
+<!-- ══════════ HERO ══════════ -->
+<section id="home" class="hero-section">
+  <div class="hero-split">
+    <!-- Left: Text -->
+    <div class="hero-left">
+      <span class="hero-eyebrow">Gourmet Charcuterie · Utah, EE.UU</span>
+      <h1 class="hero-h1">
+        Artisan Boards for<br>
+        <em>Moments You'll</em><br>
+        Never Forget
+      </h1>
+      <p class="hero-p">
+        Handcrafted charcuterie boards with premium cheeses, cured meats, and artisanal accompaniments.
+        We design unique gastronomic experiences for weddings, parties, and corporate events.
+      </p>
+      <div class="hero-ctas">
+        <a href="#products" class="cta-main">View Products</a>
+        <a href="https://wa.me/18014717367?text=Hello!%20I%20would%20like%20to%20place%20an%20order" target="_blank" class="cta-main cta-green">
+          <i class="fab fa-whatsapp"></i> Order on WhatsApp
+        </a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><i class="fas fa-star"></i><span>200+ Events</span></div>
+        <div class="badge"><i class="fas fa-leaf"></i><span>Premium Ingredients</span></div>
+        <div class="badge"><i class="fas fa-truck"></i><span>Utah Delivery</span></div>
+      </div>
+    </div>
+    <!-- Right: Photo -->
+    <div class="hero-right">
+      <div class="hero-right-inner">
+        <div class="hero-badge-float">
+          <div class="hbf-icon"><i class="fas fa-award"></i></div>
+          <div class="hbf-text">
+            <strong>Korean Charcuterie</strong>
+            K &amp; S Gourmet | Artisan Boards
+          </div>
+        </div>
+        <img src="imagenes/portada.jpeg" alt="Charcuterie Board" class="hero-img">
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════ TRUST STRIP ══════════ -->
+<div class="trust-strip">
+  <div class="trust-item"><i class="fas fa-medal"></i><span>Premium Quality</span></div>
+  <div class="trust-item"><i class="fas fa-heart"></i><span>Made with Love</span></div>
+  <div class="trust-item"><i class="fas fa-calendar-check"></i><span>Weddings · Parties · Corporate</span></div>
+  <div class="trust-item"><i class="fab fa-whatsapp"></i><span>WhatsApp Orders</span></div>
+  <div class="trust-item"><i class="fas fa-truck"></i><span>Utah Delivery</span></div>
+</div>
+ 
+<!-- ══════════ PRODUCTS ══════════ -->
+<section id="products">
+  <div class="section-header reveal">
+    <span class="section-label">Our Selection</span>
+    <h2 class="section-h2">Artisan <em>Products</em></h2>
+    <div class="ornament"><span></span><i class="fas fa-seedling"></i><span></span></div>
+    <p class="section-p">Every board, grazing table, and gift box is handcrafted with the finest ingredients, designed to make your event truly special.</p>
+  </div>
+ 
+  <div class="products-bento">
+    <!-- Card 1 -->
+    <div class="prod-card reveal reveal-d1">
+      <div class="prod-card-inner">
+        <img src="imagenes/producto 1.jpeg" alt="Charcuterie Board" class="prod-img">
+      </div>
+      <div class="prod-overlay">
+        <div class="prod-name">Gourmet Charcuterie Boards</div>
+        <div class="prod-desc">A selection of cheeses, cold cuts, fruits, and snacks carefully combined for sharing on any special occasion.</div>
+        <a href="https://wa.me/18014717367?text=Hello!%20I%20am%20interested%20in%20a%20Charcuterie%20Board" target="_blank" class="prod-btn">
+          <i class="fab fa-whatsapp"></i> Inquire
+        </a>
+      </div>
+    </div>
+ 
+    <!-- Card 2 -->
+    <div class="prod-card reveal reveal-d2">
+      <div class="prod-card-inner">
+        <img src="imagenes/producto 2.jpeg" alt="Charcuterie Board" class="prod-img">
+      </div>
+      <div class="prod-overlay">
+        <div class="prod-name">Charcuterie Boards for Events</div>
+        <div class="prod-desc">An ideal visual and gastronomic experience for meetings, celebrations, and events where everyone can enjoy and share.</div>
+        <a href="https://wa.me/18014717367?text=Hello!%20I%20am%20interested%20in%20a%20Grazing%20Table" target="_blank" class="prod-btn">
+          <i class="fab fa-whatsapp"></i> Inquire
+        </a>
+      </div>
+    </div>
+ 
+    <!-- Card 3 -->
+    <div class="prod-card reveal reveal-d1">
+      <div class="prod-card-inner">
+        <img src="imagenes/producto 3.jpeg" alt="Charcuterie Board" class="prod-img">
+      </div>
+      <div class="prod-overlay">
+        <div class="prod-name">Gourmet Gift Boxes</div>
+        <div class="prod-desc">Elegant boxes with a selection of gourmet products, perfect for surprising someone on birthdays, anniversaries, or for special occasions.</div>
+        <a href="https://wa.me/18014717367?text=Hello!%20I%20am%20interested%20in%20a%20Gourmet%20Gift%20Box" target="_blank" class="prod-btn">
+          <i class="fab fa-whatsapp"></i> Inquire
+        </a>
+      </div>
+    </div>
+ 
+    <!-- Card 4 -->
+    <div class="prod-card reveal reveal-d2">
+      <div class="prod-card-inner">
+        <img src="imagenes/producto 4.jpeg" alt="Charcuterie Board" class="prod-img1">
+      </div>
+      <div class="prod-overlay">
+        <div class="prod-name">Special Celebration Boards</div>
+        <div class="prod-desc">Boards prepared with premium ingredients and a unique presentation to elevate any celebration.</div>
+        <a href="https://wa.me/18014717367?text=Hello!%20I%20am%20interested%20in%20an%20Event%20Board" target="_blank" class="prod-btn">
+          <i class="fab fa-whatsapp"></i> Inquire
+        </a>
+      </div>
+    </div>
+ 
+    <!-- Card 5 -->
+    <div class="prod-card reveal reveal-d3">
+      <div class="prod-card-inner">
+        <img src="imagenes/producto 5.jpeg" alt="Charcuterie Board" class="prod-img">
+      </div>
+      <div class="prod-overlay">
+        <div class="prod-name">Mini Celebration Boxes</div>
+        <div class="prod-desc">Small boxes with delicious gourmet bites, ideal for gifts, special touches, or intimate celebrations.</div>
+        <a href="https://wa.me/18014717367?text=Hello!%20I%20am%20interested%20in%20a%20Festive%20Mini%20Box" target="_blank" class="prod-btn">
+          <i class="fab fa-whatsapp"></i> Inquire
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════ ABOUT ══════════ -->
+<section id="about" class="about-section">
+  <div class="about-wrap">
+    <!-- Left: Photo -->
+    <div class="about-img-col">
+      <div class="about-img-col-inner">
+        <img src="imagenes/our story.jpeg" alt="Charcuterie Board" class="about-img">
+      </div>
+      <div class="about-deco"></div>
+    </div>
+    <!-- Right: Text -->
+    <div class="about-text-col reveal">
+      <span class="section-label">Our Story</span>
+      <h2 class="section-h2">The Art of<br><em>Gourmet Charcuterie</em></h2>
+      <div class="ornament"><span></span><i class="fas fa-seedling"></i></div>
+      <p class="section-p">
+        K&amp;S Gourmet was born from a deep passion for gastronomy and the desire to transform every celebration into an unforgettable experience.
+        Our initials represent two people united by their love of great food and attention to detail.
+      </p>
+      <p class="section-p mt">
+        We carefully select every ingredient, working with trusted local producers. From intimate weddings to large corporate events,
+        we bring elegance, flavor, and exclusivity to every occasion.
+      </p>
+      <div class="about-pills">
+        <span class="pill">Premium Ingredients</span>
+        <span class="pill">Handmade</span>
+        <span class="pill">Custom Design</span>
+        <span class="pill">Utah Delivery</span>
+        <span class="pill">Valentine's Day</span>
+        <span class="pill">Weddings &amp; Parties</span>
+      </div>
+      <div class="about-stats">
+        <div class="astat"><span class="astat-n">50+</span><span class="astat-l">Events</span></div>
+        <div class="astat"><span class="astat-n">5★</span><span class="astat-l">Rating</span></div>
+        <div class="astat"><span class="astat-n">3+</span><span class="astat-l">Years</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════ EVENTS (oculto, sin padding) ══════════ -->
+<section id="events" class="events-section"></section>
+ 
+<!-- ══════════ TESTIMONIALS ══════════ -->
+<section id="testimonials">
+  <div class="section-header reveal">
+    <span class="section-label">What Our Clients Say</span>
+    <h2 class="section-h2">Real <em>Testimonials</em></h2>
+    <div class="ornament"><span></span><i class="fas fa-seedling"></i><span></span></div>
+  </div>
+ 
+  <div class="test-grid">
+    <div class="test-card reveal">
+      <div class="quote-mark">"</div>
+      <div class="test-stars">★★★★</div>
+      <p class="test-body">We hired K&amp;S Gourmet for our wedding and we were absolutely blown away. The board was a visual masterpiece and delicious — all our guests asked for the contact!</p>
+      <div class="test-author">
+        <div class="test-av av1">A</div>
+        <div>
+          <div class="test-nm">Andrea &amp; Marco</div>
+          <div class="test-ev">Wedding · Utah, 2024</div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="test-card reveal reveal-d1">
+      <div class="quote-mark">"</div>
+      <div class="test-stars">★★★★★</div>
+      <p class="test-body">The grazing table for my corporate event was spectacular. The level of detail and quality of the products exceeded all expectations. Absolutely recommend them.</p>
+      <div class="test-author">
+        <div class="test-av av2">C</div>
+        <div>
+          <div class="test-nm">Carlos Mendoza</div>
+          <div class="test-ev">Corporate Event · 2024</div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="test-card reveal reveal-d2">
+      <div class="quote-mark">"</div>
+      <div class="test-stars">★★★★★</div>
+      <p class="test-body">I ordered a gourmet gift box for Valentine's Day and it was a total hit. Beautiful presentation, top-quality products, and super fast and friendly service on WhatsApp.</p>
+      <div class="test-author">
+        <div class="test-av av3">V</div>
+        <div>
+          <div class="test-nm">Valeria Torres</div>
+          <div class="test-ev">Gourmet Box · 2025</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════ LOCATION — REDISEÑADO ══════════ -->
+<section id="location" class="location-section">
+  <div class="ubi-wrap">
+ 
+    <!-- LEFT: Contact Info -->
+    <div class="ubi-info reveal">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-h2">Our<br><em>Location</em></h2>
+      <div class="ornament">
+        <span></span>
+        <i class="fas fa-seedling"></i>
+        <span></span>
+      </div>
+ 
+      <div class="ubi-items">
+        <div class="ubi-item">
+          <div class="ubi-ic"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="ubi-txt">
+            <h4>Address</h4>
+            <p>Utah, USA<br>Delivery available throughout Utah Metropolitan Area</p>
+          </div>
+        </div>
+ 
+        <div class="ubi-item">
+          <div class="ubi-ic"><i class="fab fa-whatsapp"></i></div>
+          <div class="ubi-txt">
+            <h4>WhatsApp</h4>
+            <p>
+              <a href="https://wa.me/18014717367">+1 (801) 471-7367</a><br>
+              We reply fast 💬
+            </p>
+          </div>
+        </div>
+ 
+        <div class="ubi-item">
+          <div class="ubi-ic"><i class="fas fa-clock"></i></div>
+          <div class="ubi-txt">
+            <h4>Business Hours</h4>
+            <p>Mon – Fri: 9:00 AM – 7:00 PM<br>Sat – Sun: 9:00 AM – 4:00 PM</p>
+          </div>
+        </div>
+ 
+        <div class="ubi-item">
+          <div class="ubi-ic"><i class="fab fa-instagram"></i></div>
+          <div class="ubi-txt">
+            <h4>Instagram</h4>
+            <p>
+              <a href="https://www.instagram.com/kandscharcuterieco" target="_blank">@kandscharcuterieco</a><br>
+              Follow us to see our creations
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- RIGHT: Decorative Visual Panel -->
+    <div class="ubi-visual">
+      <div class="ubi-visual-bg"></div>
+      <div class="ubi-visual-inner">
+ 
+        <!-- Tagline -->
+        <div class="ubi-tagline">
+          <p class="ubi-tagline-quote">
+            "Where every board tells<br>a <em>story worth savoring</em>"
+          </p>
+          <div class="ubi-tagline-rule"></div>
+          <span class="ubi-tagline-sub">K&amp;S Gourmet · Utah, USA</span>
+        </div>
+ 
+        <div class="ubi-divider"></div>
+ 
+        <!-- Service Area Cards -->
+        <div class="ubi-service-cards">
+          <div class="ubi-scard">
+            <i class="fas fa-truck ubi-scard-icon"></i>
+            <span class="ubi-scard-title">Utah Delivery</span>
+            <span class="ubi-scard-desc">We deliver across the Salt Lake City metro area</span>
+          </div>
+          <div class="ubi-scard">
+            <i class="fas fa-calendar-check ubi-scard-icon"></i>
+            <span class="ubi-scard-title">Pre-Order</span>
+            <span class="ubi-scard-desc">Book your board at least 48 hrs in advance</span>
+          </div>
+          <div class="ubi-scard">
+            <i class="fas fa-hand-holding-heart ubi-scard-icon"></i>
+            <span class="ubi-scard-title">Pickup Available</span>
+            <span class="ubi-scard-desc">Coordinate your pickup directly via WhatsApp</span>
+          </div>
+          <div class="ubi-scard">
+            <i class="fas fa-star ubi-scard-icon"></i>
+            <span class="ubi-scard-title">Custom Orders</span>
+            <span class="ubi-scard-desc">Tailored boards for any event size or occasion</span>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+ 
+  </div>
+</section>
+ 
+<!-- ══════════ CONTACT / CTA ══════════ -->
+<section id="contact" class="contact-section">
+  <div class="cta-bg-text">K&amp;S</div>
+  <div class="cta-inner reveal">
+    <span class="section-label">Ready for your event?</span>
+    <h2 class="section-h2" style="margin-bottom:1rem">Let's Make Something<br><em>Unforgettable</em></h2>
+    <div class="ornament ornament-center"><span class="oc-line"></span><i class="fas fa-seedling"></i><span class="oc-line"></span></div>
+    <p class="section-p cta-p">Tell us about your event and we'll create a custom proposal together. Weddings, birthdays, corporate events, and any special celebration.</p>
+    <div class="cta-row">
+      <a href="https://wa.me/18014717367?text=Hello!%20I%20would%20like%20to%20place%20an%20order%20at%20K%26S%20Gourmet" target="_blank" class="cta-wa">
+        <i class="fab fa-whatsapp"></i> Place Order on WhatsApp
+      </a>
+      <a href="https://www.instagram.com/kandscharcuterieco?igsh=MTRxeHJjNWVwbzh4cA%3D%3D" target="_blank" class="cta-ig">
+        <i class="fab fa-instagram"></i> View on Instagram
+      </a>
+    </div>
+    <div class="socials">
+      <a href="https://wa.me/18014717367" target="_blank" class="soc-ic"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/charcuteriacoreana/" target="_blank" class="soc-ic"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/ksgourmet/" target="_blank" class="soc-ic"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.tiktok.com/@ksgourmet" target="_blank" class="soc-ic"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+</section>
+ 
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="ft-brand">
+      <a href="#home" class="logo">
+        <div>
+          <div class="logo-text logo-text-light">K&amp;<span>S</span> Gourmet</div>
+          <span class="logo-sub logo-sub-light">Charcuterie · Utah</span>
+        </div>
+      </a>
+      <p class="ft-desc">Artisan charcuterie boards for weddings, corporate events, and celebrations in Utah, EE.UU. Gourmet quality in every detail.</p>
+    </div>
+    <div class="ft-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="https://wa.me/18014717367" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/kandscharcuterieco/" target="_blank"><i class="fab fa-instagram"></i> @kandscharcuterieco</a></li>
+        <li><a href="https://www.facebook.com/ksgourmet/" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+        <li><a href="https://www.tiktok.com/@ksgourmet" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a></li>
+        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Utah, EE.UU</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <p>© 2026 K&amp;S Gourmet · All rights reserved</p>
+    <div class="footer-socs">
+      <a href="https://wa.me/18014717367" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/kandscharcuterieco/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/ksgourmet/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.tiktok.com/@ksgourmet" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+</footer>
+ 
+<!-- Floating Buttons -->
+<div class="float-btns">
+  <a href="https://www.instagram.com/kandscharcuterieco?igsh=MTRxeHJjNWVwbzh4cA%3D%3D" target="_blank" class="ig-float" title="Follow us on Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://wa.me/18014717367?text=Hello!%20I%20would%20like%20to%20place%20an%20order" target="_blank" class="wa-float" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+ 
+<script src="app.js"></script>
+</body>
+</html> 
